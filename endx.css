@@ -1,0 +1,101 @@
+* {   margin:0;  
+padding:0;
+
+
+   }
+   body{background-color:aliceblue;
+      border-radius: 0%;
+      padding: 50px;
+height:100vh;
+
+
+}
+.boos{
+          
+   display:inline-flex;
+      background-color: red;
+      height:50px;
+      width:50px;
+      flex-flow: column wrap;
+      flex-wrap: wrap;
+      align-items:center  ;
+clip-path:;
+    }
+    .ph {display: flex;
+      justify-content:;
+      align-items: center;
+      position:;
+
+       right: ;
+      top: ;
+   left: ;
+bottom: ;
+width: 350px;
+height: 420px;
+}
+    /* .son1{ background-color:brown; */
+   
+  /* margin-bottom: 60px; */
+  
+  /* padding: 20px;} */
+       .son2{ background-color: chartreuse;
+         padding:60px ;  
+          margin: 60px;
+          margin-top: 0;
+          padding-bottom: 100px;
+          width:10%;     
+         height: auto; }
+ 
+  .ob { position: relative;
+    top: 0;
+   display: flex;
+    background-color: cornflowerblue; 
+   justify-content: space-around;
+   
+   }
+
+.title{display: flex;
+   justify-content: center;
+   background-color: rgb(33, 33, 116);
+   height:auto ;
+width:aouto;
+margin:50px ;
+padding: 10px ;
+font-size: ;
+font-family: ;
+font-weight: ;
+font-style: italic;
+align-items: center;
+}
+ 
+.table{display:flex;
+   justify-content: center;
+
+   }
+    tr, td, th{border-collapse: collapse;
+                border: 1px solid rgb(108, 54, 54);
+                margin:;
+               padding:;
+              direction: rtl;
+               text-align: center;
+               
+               
+                } 
+                .one{border: 3px solid ;
+                  border-radius: 60px;
+                width: 300px;
+               background-color: rgba(53, 83, 113, 0.1);
+               height: 10px;
+            }
+
+            .two{width: 500px;
+            height: ;
+         background-color: rgba(223, 223, 234, 0.1);}
+      .skill{background-color: rgb(5, 36, 171);
+      width: 10px;
+        }
+        
+         p{
+            color: aliceblue;
+             font-family: 'Times New Roman', Times, serif;}
+             
